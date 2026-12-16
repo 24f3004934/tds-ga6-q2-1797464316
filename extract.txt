@@ -1,0 +1,4 @@
+# Agent Instructions
+1. Access interactive chart.
+2. Extract exact revenue values.
+3. Publish JSON object.
